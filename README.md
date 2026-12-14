@@ -174,3 +174,9 @@ account `cluster-rbac` creates and put it in `backstage-idp/.env`:
 kubectl create token backstage-viewer -n default --duration=87600h
 ```
 
+
+## License
+
+Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+More platform engineering tools and help: [efekaya.io](https://efekaya.io).
